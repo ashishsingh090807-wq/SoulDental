@@ -1,0 +1,3 @@
+@echo off
+echo Starting SOUL Dental local server...
+npx serve -l 8000

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Services – SOUL Dental | Root Canal, Extraction, Cosmetic & More</title>
+  <meta name="description" content="Explore all dental services at SOUL Dental Manikonda: root canal treatment, tooth extraction, wisdom teeth removal, cosmetic dentistry, preventive care & general dentistry. Call 090300 39393." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+    .service-full-card {
+      background: var(--white); border-radius: var(--radius-xl);
+      overflow: hidden; box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-200); transition: var(--transition);
+      display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+    }
+    .service-full-card:nth-child(even) { direction: rtl; }
+    .service-full-card:nth-child(even) > * { direction: ltr; }
+    .service-full-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .sfc-content { padding: 48px; }
+    .sfc-image { height: 360px; overflow: hidden; }
+    .sfc-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .service-full-card:hover .sfc-image img { transform: scale(1.05); }
+    .service-benefits { display: flex; flex-direction: column; gap: 10px; margin: 20px 0 24px; }
+    .benefit-item { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; color: var(--text-secondary); }
+    .benefit-item::before { content: '✓'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    @media (max-width: 860px) {
+      .service-full-card { grid-template-columns: 1fr; direction: ltr !important; }
+      .sfc-image { height: 240px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" data-i18n="nav-home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav-about">About</a></li>
+        <li><a href="services.html" class="nav-link active" data-i18n="nav-services">Services</a></li>
+        <li><a href="gallery.html" class="nav-link" data-i18n="nav-gallery">Gallery</a></li>
+        <li><a href="reviews.html" class="nav-link" data-i18n="nav-reviews">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+        <li class="nav-cta"><a href="appointment.html" class="btn btn-primary">📅 Book Appointment</a></li>
+      </ul>
+      <button class="lang-toggle" id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"><span class="lang-inactive">తె</span> | <span class="lang-active">EN</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1 data-i18n="banner-services-title">Our Dental Services</h1>
+      <p data-i18n="banner-services-sub">Comprehensive dental care tailored to your needs</p>
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav-home">Home</a><span>/</span><span data-i18n="nav-services">Services</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES OVERVIEW GRID -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up">🦷 What We Offer</span>
+        <h2 class="section-title fade-up stagger-1">All 6 Dental Services</h2>
+        <p class="section-subtitle fade-up stagger-2">Expert treatment for every dental need — from routine care to advanced procedures.</p>
+        <div class="divider fade-up stagger-3"></div>
+      </div>
+      <div class="services-grid" style="margin-top:60px;">
+        <div class="service-card fade-up stagger-1">
+          <div class="service-icon">🦷</div>
+          <h3>Root Canal Treatment</h3>
+          <p>Advanced endodontic treatment to save infected teeth, eliminate pain, and restore complete function.</p>
+          <div class="service-meta"><span>⏱ 60–90 min</span><span>🏥 Single/Multi-session</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+        <div class="service-card fade-up stagger-2">
+          <div class="service-icon">🔧</div>
+          <h3>Tooth Extraction</h3>
+          <p>Simple and surgical extractions performed with precision and minimal discomfort under local anesthesia.</p>
+          <div class="service-meta"><span>⏱ 30–45 min</span><span>💊 Anesthesia included</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+        <div class="service-card fade-up stagger-3">
+          <div class="service-icon">🦴</div>
+          <h3>Wisdom Teeth Removal</h3>
+          <p>Safe and effective wisdom tooth extraction with expert aftercare to prevent infection and ensure smooth healing.</p>
+          <div class="service-meta"><span>⏱ 45–60 min</span><span>📋 X-ray included</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+        <div class="service-card fade-up stagger-4">
+          <div class="service-icon">🏥</div>
+          <h3>General Dental Care</h3>
+          <p>Comprehensive dental examinations, fillings, crowns, bridges, and all general dentistry services.</p>
+          <div class="service-meta"><span>⏱ 30–60 min</span><span>✅ Walk-in welcome</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+        <div class="service-card fade-up stagger-5">
+          <div class="service-icon">🛡️</div>
+          <h3>Preventive Care</h3>
+          <p>Teeth cleaning, scaling, polishing, and fluoride treatments to prevent cavities and gum disease before they start.</p>
+          <div class="service-meta"><span>⏱ 30–45 min</span><span>🔄 Every 6 months</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+        <div class="service-card fade-up stagger-6">
+          <div class="service-icon">✨</div>
+          <h3>Cosmetic Dentistry</h3>
+          <p>Smile makeovers, teeth whitening, veneers, bonding, and contouring. Look and feel your most confident.</p>
+          <div class="service-meta"><span>⏱ 45–120 min</span><span>🌟 Stunning results</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm">Book Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILED SERVICE CARDS -->
+  <section class="section-pad" style="background:var(--off-white);">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up">🔍 In Detail</span>
+        <h2 class="section-title fade-up stagger-1">A Closer Look at Our Top Services</h2>
+        <div class="divider fade-up stagger-2"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:40px;margin-top:60px;">
+
+        <!-- RCT -->
+        <div class="service-full-card fade-up">
+          <div class="sfc-content">
+            <span class="tag tag-blue" style="margin-bottom:16px;">Most Popular</span>
+            <h3>Root Canal Treatment</h3>
+            <p style="margin:12px 0;">Root canal treatment saves a severely infected or decayed tooth from extraction. Using modern rotary instruments and digital X-rays, Dr. Sonika ensures a virtually pain-free procedure.</p>
+            <div class="service-benefits">
+              <div class="benefit-item">Eliminates toothache and infection permanently</div>
+              <div class="benefit-item">Saves your natural tooth structure</div>
+              <div class="benefit-item">Completed in 1–2 comfortable sessions</div>
+              <div class="benefit-item">Long-lasting results with proper care</div>
+            </div>
+            <div class="service-meta"><span>⏱ 60–90 minutes per session</span></div>
+            <a href="appointment.html" class="btn btn-primary" style="margin-top:20px;">📅 Book RCT Appointment</a>
+          </div>
+          <div class="sfc-image">
+            <img src="assets/images/treatment-room-1.jpg" alt="Root Canal Treatment Room at SOUL Dental" />
+          </div>
+        </div>
+
+        <!-- Cosmetic -->
+        <div class="service-full-card fade-up">
+          <div class="sfc-content">
+            <span class="tag tag-green" style="margin-bottom:16px;">Transform Your Smile</span>
+            <h3>Cosmetic Dentistry</h3>
+            <p style="margin:12px 0;">Whether you want whiter teeth, a perfect smile, or to fix chipped teeth — our cosmetic dentistry services are designed to give you the smile you've always dreamed of.</p>
+            <div class="service-benefits">
+              <div class="benefit-item">Professional teeth whitening in one session</div>
+              <div class="benefit-item">Porcelain veneers for a flawless smile</div>
+              <div class="benefit-item">Dental bonding for chipped or cracked teeth</div>
+              <div class="benefit-item">Smile design consultations available</div>
+            </div>
+            <div class="service-meta"><span>⏱ 45–120 minutes</span></div>
+            <a href="appointment.html" class="btn btn-accent" style="margin-top:20px;">✨ Book Smile Consultation</a>
+          </div>
+          <div class="sfc-image">
+            <img src="assets/images/treatment-room-2.jpg" alt="Cosmetic Dentistry at SOUL Dental" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:linear-gradient(135deg,var(--primary),var(--navy));padding:80px 0;">
+    <div class="container text-center">
+      <h2 class="text-white fade-up">Not Sure Which Service You Need?</h2>
+      <p style="color:rgba(255,255,255,0.8);margin:16px auto 36px;max-width:500px;" class="fade-up stagger-1">Book a free consultation and let Dr. Sonika guide you to the right treatment plan for your smile.</p>
+      <div class="fade-up stagger-2" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="appointment.html" class="btn btn-white btn-lg">📅 Free Consultation</a>
+        <a href="tel:+919030039393" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5);color:white;">📞 Call 090300 39393</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo" style="margin-bottom:0"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name" style="color:white">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></div><p>Comprehensive dental care in Manikonda, Hyderabad.</p></div>
+        <div><div class="footer-heading">Quick Links</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="appointment.html">Book Appointment</a></li></ul></div>
+        <div><div class="footer-heading">Services</div><ul class="footer-links"><li><a href="services.html">Root Canal</a></li><li><a href="services.html">Extraction</a></li><li><a href="services.html">Wisdom Teeth</a></li><li><a href="services.html">Cosmetic</a></li></ul></div>
+        <div><div class="footer-heading">Contact</div><div class="footer-contact-item"><span>📞</span><p><a href="tel:+919030039393" style="color:rgba(255,255,255,0.6)">090300 39393</a></p></div><div class="footer-contact-item"><span>📍</span><p>Manikonda, Hyderabad</p></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 SOUL Dental. All rights reserved.</p><p>Made with ❤️ for beautiful smiles</p></div>
+    </div>
+  </footer>
+
+  <div class="floating-buttons">
+    <a href="https://wa.me/919030039393" target="_blank" class="fab fab-whatsapp" rel="noopener">💬<span class="fab-label">WhatsApp</span></a>
+    <a href="tel:+919030039393" class="fab fab-call">📞<span class="fab-label">Call Now</span></a>
+  </div>
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment – SOUL Dental | Manikonda Hyderabad</title>
+  <meta name="description" content="Book your dental appointment online at SOUL Dental in Manikonda, Hyderabad. Select your service, choose a time, and confirm — simple, fast, and free. Call 090300 39393." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" data-i18n="nav-home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav-about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav-services">Services</a></li>
+        <li><a href="gallery.html" class="nav-link" data-i18n="nav-gallery">Gallery</a></li>
+        <li><a href="reviews.html" class="nav-link" data-i18n="nav-reviews">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+        <li class="nav-cta"><a href="appointment.html" class="btn btn-primary active">📅 Book Appointment</a></li>
+      </ul>
+      <button class="lang-toggle" id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"><span class="lang-inactive">తె</span> | <span class="lang-active">EN</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1 data-i18n="banner-appt-title">Book Your Appointment</h1>
+      <p data-i18n="banner-appt-sub">Fill in your details and we'll confirm your slot right away</p>
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav-home">Home</a><span>/</span><span data-i18n="nav-book">Appointment</span></div>
+    </div>
+  </div>
+
+  <section class="section-pad appointment-section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:start;" class="fade-up">
+
+        <!-- LEFT INFO -->
+        <div>
+          <span class="badge section-label" data-i18n="appt-badge">📅 Easy Booking</span>
+          <h2 style="margin:16px 0;" data-i18n="appt-heading">Schedule Your Visit</h2>
+          <div class="divider" style="margin:20px 0;"></div>
+          <p style="margin-bottom:28px;" data-i18n="appt-desc">Fill in the form and our team will confirm your appointment via phone or WhatsApp within a few hours.</p>
+
+          <div class="contact-info-item" style="margin-bottom:12px;">
+            <div class="contact-icon">🕘</div>
+            <div class="contact-info-text">
+              <h4>Clinic Hours</h4>
+              <p>Mon–Fri: 9:00 AM – 8:00 PM<br>Sat: 9:00 AM – 6:00 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="contact-info-item" style="margin-bottom:12px;">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info-text">
+              <h4>Prefer to Call?</h4>
+              <a href="tel:+919030039393"><p>090300 39393</p></a>
+            </div>
+          </div>
+          <div class="contact-info-item" style="margin-bottom:12px;">
+            <div class="contact-icon">💬</div>
+            <div class="contact-info-text">
+              <h4>WhatsApp Us</h4>
+              <a href="https://wa.me/919030039393?text=Hello! I'd like to book an appointment at SOUL Dental." target="_blank" rel="noopener"><p>Chat with us directly</p></a>
+            </div>
+          </div>
+
+          <div class="highlight-box" style="margin-top:24px;">
+            <h4 style="margin-bottom:8px;">⭐ 4.9 / 5 Rating</h4>
+            <p style="font-size:0.88rem;">Join 61+ happy patients who trust SOUL Dental for their oral health. We respond to all bookings within 2–3 hours.</p>
+          </div>
+        </div>
+
+        <!-- BOOKING FORM -->
+        <div>
+          <div class="form-container" style="margin:0;">
+            <h3 style="margin-bottom:8px;" data-i18n="appt-form-title">📋 Your Appointment Details</h3>
+            <p style="margin-bottom:32px;font-size:0.9rem;color:var(--gray-600);" data-i18n="appt-form-sub">All fields marked * are required. We'll confirm your booking via phone or WhatsApp.</p>
+
+            <form id="appointment-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="fullname" data-i18n="label-name">Full Name *</label>
+                  <input type="text" id="fullname" name="fullname" class="form-input" placeholder="e.g. Rahul Sharma" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="phone" data-i18n="label-phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" class="form-input" placeholder="e.g. 9876543210" required autocomplete="tel" />
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="email" data-i18n="label-email">Email Address</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="e.g. rahul@email.com" autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="service" data-i18n="label-service">Service Required *</label>
+                  <select id="service" name="service" class="form-select" required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="root-canal">Root Canal Treatment</option>
+                    <option value="extraction">Tooth Extraction</option>
+                    <option value="wisdom">Wisdom Teeth Removal</option>
+                    <option value="general">General Dental Care</option>
+                    <option value="preventive">Preventive Care / Cleaning</option>
+                    <option value="cosmetic">Cosmetic Dentistry</option>
+                    <option value="consultation">Free Consultation</option>
+                    <option value="other">Other / Not Sure</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="preferred-date" data-i18n="label-date">Preferred Date *</label>
+                  <input type="date" id="preferred-date" name="preferred-date" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="preferred-time" data-i18n="label-time">Preferred Time *</label>
+                  <select id="preferred-time" name="preferred-time" class="form-select" required>
+                    <option value="" disabled selected>Select a time slot</option>
+                    <option value="9-10">9:00 AM – 10:00 AM</option>
+                    <option value="10-11">10:00 AM – 11:00 AM</option>
+                    <option value="11-12">11:00 AM – 12:00 PM</option>
+                    <option value="12-1">12:00 PM – 1:00 PM</option>
+                    <option value="2-3">2:00 PM – 3:00 PM</option>
+                    <option value="3-4">3:00 PM – 4:00 PM</option>
+                    <option value="4-5">4:00 PM – 5:00 PM</option>
+                    <option value="5-6">5:00 PM – 6:00 PM</option>
+                    <option value="6-7">6:00 PM – 7:00 PM</option>
+                    <option value="7-8">7:00 PM – 8:00 PM</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="message" data-i18n="label-notes">Additional Notes / Symptoms</label>
+                  <textarea id="message" name="message" class="form-textarea" placeholder="Describe your concern, pain level, or any relevant medical history..."></textarea>
+                </div>
+                <div class="form-group full">
+                  <button type="submit" class="btn btn-primary btn-lg form-submit" data-i18n="submit-btn">📅 Confirm Appointment Request</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="success-message" id="success-msg">
+              <div style="font-size:3rem;margin-bottom:12px;">🎉</div>
+              <h3 data-i18n="success-title">Appointment Request Sent!</h3>
+              <p data-i18n="success-desc">Thank you! Our team will call or WhatsApp you within 2–3 hours to confirm your appointment. We look forward to seeing you!</p>
+              <div style="margin-top:20px;">
+                <a href="tel:+919030039393" class="btn btn-accent btn-sm">📞 Call to Confirm</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up">❓ FAQ</span>
+        <h2 class="section-title fade-up stagger-1">Frequently Asked Questions</h2>
+        <div class="divider fade-up stagger-2"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:60px;" class="fade-up stagger-2">
+        <div class="contact-info-item"><div class="contact-icon">🕐</div><div class="contact-info-text"><h4>How soon will you confirm my booking?</h4><p>Our team responds within 2–3 hours during clinic hours (Mon–Sat, 9 AM – 8 PM).</p></div></div>
+        <div class="contact-info-item"><div class="contact-icon">💰</div><div class="contact-info-text"><h4>Is there a consultation fee?</h4><p>We offer free initial consultations! Treatment fees vary by service and are discussed transparently.</p></div></div>
+        <div class="contact-info-item"><div class="contact-icon">🚶</div><div class="contact-info-text"><h4>Do you accept walk-in patients?</h4><p>Yes! Walk-ins are welcome, but booking in advance ensures your preferred time slot is reserved.</p></div></div>
+        <div class="contact-info-item"><div class="contact-icon">🏥</div><div class="contact-info-text"><h4>What if I need to reschedule?</h4><p>Simply call or WhatsApp us and we'll accommodate your rescheduling request at no extra charge.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo" style="margin-bottom:0"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name" style="color:white">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></div><p>Book your visit online or call us at 090300 39393.</p></div>
+        <div><div class="footer-heading">Quick Links</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><div class="footer-heading">Services</div><ul class="footer-links"><li><a href="services.html">Root Canal</a></li><li><a href="services.html">Extraction</a></li><li><a href="services.html">Cosmetic</a></li><li><a href="services.html">Preventive</a></li></ul></div>
+        <div><div class="footer-heading">Contact</div><div class="footer-contact-item"><span>📞</span><p><a href="tel:+919030039393" style="color:rgba(255,255,255,0.6)">090300 39393</a></p></div><div class="footer-contact-item"><span>📍</span><p>Manikonda, Hyderabad 500089</p></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 SOUL Dental. All rights reserved.</p><p>Made with ❤️ for beautiful smiles</p></div>
+    </div>
+  </footer>
+  <div class="floating-buttons">
+    <a href="https://wa.me/919030039393?text=Hello! I'd like to book an appointment." target="_blank" class="fab fab-whatsapp" rel="noopener">💬<span class="fab-label">WhatsApp</span></a>
+    <a href="tel:+919030039393" class="fab fab-call">📞<span class="fab-label">Call Now</span></a>
+  </div>
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

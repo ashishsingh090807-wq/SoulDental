@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery – SOUL Dental Clinic | Real Photos from Manikonda</title>
+  <meta name="description" content="View real photos of SOUL Dental clinic in Manikonda, Hyderabad — treatment rooms, clinic exterior, modern equipment, and consulting areas." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" data-i18n="nav-home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav-about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav-services">Services</a></li>
+        <li><a href="gallery.html" class="nav-link active" data-i18n="nav-gallery">Gallery</a></li>
+        <li><a href="reviews.html" class="nav-link" data-i18n="nav-reviews">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+        <li class="nav-cta"><a href="appointment.html" class="btn btn-primary">📅 Book Appointment</a></li>
+      </ul>
+      <button class="lang-toggle" id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"><span class="lang-inactive">$F</span> | <span class="lang-active">EN</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Our Clinic Gallery</h1>
+      <p>A look inside SOUL Dental — modern, clean, and welcoming</p>
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Gallery</span></div>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up">📸 Inside SOUL Dental</span>
+        <h2 class="section-title fade-up stagger-1">Our Clinic Space</h2>
+        <p class="section-subtitle fade-up stagger-2">Modern equipment, spotless hygiene, and a welcoming atmosphere designed for your comfort.</p>
+        <div class="divider fade-up stagger-3"></div>
+      </div>
+
+      <!-- GALLERY GRID -->
+      <div class="gallery-grid fade-up stagger-2">
+        <div class="gallery-item">
+          <img src="assets/images/clinic-exterior.jpg" alt="SOUL Dental Clinic Exterior — Manikonda Hyderabad" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">🏥 Clinic Exterior</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/dr-sonika-office.jpg" alt="Dr. Sonika Reddy's Consultation Office" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">👩‍⚕️ Dr. Sonika's Office</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/treatment-room-1.jpg" alt="Modern Dental Treatment Room at SOUL Dental" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">🦷 Treatment Room 1</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/treatment-room-2.jpg" alt="State-of-the-art Dental Equipment Room" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">🔬 Treatment Room 2</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/clinic-interior.jpg" alt="SOUL Dental Clinic Interior — Clean and Modern" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">🏠 Clinic Interior</span></div>
+        </div>
+      </div>
+
+      <!-- GALLERY NOTE -->
+      <div class="highlight-box fade-up" style="margin-top:48px;text-align:center;">
+        <p style="color:var(--navy);font-size:1rem;">
+          📸 All photos are from SOUL Dental's actual clinic, shared by real patients on Google Maps. 
+          Click any image to view it full size.
+        </p>
+        <a href="https://www.google.com/maps/place/SOUL+Dental/@17.3905697,78.3817387" target="_blank" class="btn btn-primary" style="margin-top:20px;" rel="noopener">View More on Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLINIC FEATURES -->
+  <section class="section-pad" style="background:var(--off-white);">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up">✨ Our Facilities</span>
+        <h2 class="section-title fade-up stagger-1">World-Class Dental Environment</h2>
+        <div class="divider fade-up stagger-2"></div>
+      </div>
+      <div class="services-grid" style="margin-top:60px;">
+        <div class="service-card fade-up stagger-1">
+          <div class="service-icon">🔬</div>
+          <h3>Advanced Equipment</h3>
+          <p>Latest dental chairs, digital X-ray machines, and sterilization equipment for the safest treatment experience.</p>
+        </div>
+        <div class="service-card fade-up stagger-2">
+          <div class="service-icon">🧼</div>
+          <h3>Hygiene Standards</h3>
+          <p>All instruments are sterilized using hospital-grade autoclaves. Single-use disposables wherever applicable.</p>
+        </div>
+        <div class="service-card fade-up stagger-3">
+          <div class="service-icon">😌</div>
+          <h3>Comfortable Atmosphere</h3>
+          <p>Air-conditioned rooms, comfortable seating, and a calm environment designed to reduce dental anxiety.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image Lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="Clinic photo" />
+  </div>
+
+  <!-- CTA -->
+  <section style="background:linear-gradient(135deg,var(--primary),var(--navy));padding:80px 0;">
+    <div class="container text-center">
+      <h2 class="text-white fade-up">Experience It in Person</h2>
+      <p style="color:rgba(255,255,255,0.8);margin:16px auto 36px;max-width:500px;" class="fade-up stagger-1">Pictures tell a story, but a visit makes it real. Come see our clinic and meet Dr. Sonika today!</p>
+      <div class="fade-up stagger-2" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="appointment.html" class="btn btn-white btn-lg">📅 Book a Visit</a>
+        <a href="contact.html" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5);color:white;">📍 Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo" style="margin-bottom:0"><div class="nav-logo-icon">🦷</div><div class="nav-logo-text"><div class="brand-name" style="color:white">SOUL DENTAL</div><div class="brand-sub">Smile · Care · Trust</div></div></div><p>Modern dental clinic in Manikonda, Hyderabad.</p></div>
+        <div><div class="footer-heading">Quick Links</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="appointment.html">Book Now</a></li></ul></div>
+        <div><div class="footer-heading">Gallery</div><ul class="footer-links"><li><a href="gallery.html">Clinic Exterior</a></li><li><a href="gallery.html">Treatment Rooms</a></li><li><a href="gallery.html">Dr. Sonika's Office</a></li><li><a href="gallery.html">Clinic Interior</a></li></ul></div>
+        <div><div class="footer-heading">Contact</div><div class="footer-contact-item"><span>📞</span><p><a href="tel:+919030039393" style="color:rgba(255,255,255,0.6)">090300 39393</a></p></div><div class="footer-contact-item"><span>📍</span><p>Manikonda, Hyderabad</p></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 SOUL Dental. All rights reserved.</p><p>Made with ❤️ for beautiful smiles</p></div>
+    </div>
+  </footer>
+  <div class="floating-buttons">
+    <a href="https://wa.me/919030039393" target="_blank" class="fab fab-whatsapp" rel="noopener">💬<span class="fab-label">WhatsApp</span></a>
+    <a href="tel:+919030039393" class="fab fab-call">📞<span class="fab-label">Call Now</span></a>
+  </div>
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

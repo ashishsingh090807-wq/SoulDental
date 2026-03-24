@@ -1,0 +1,419 @@
+�<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOUL Dental � Your Smile, Our Soulful Care | Manikonda, Hyderabad</title>
+  <meta name="description" content="SOUL Dental is a trusted dental clinic in Manikonda, Hyderabad offering root canal, teeth whitening, cosmetic dentistry and more. Rated 4.9⭐ by 61+ happy patients. Call 090300 39393." />
+  <meta name="keywords" content="dental clinic Manikonda, root canal treatment Hyderabad, teeth whitening, Dr Sonika Reddy, SOUL Dental, cosmetic dentistry Hyderabad" />
+  <link rel="canonical" href="https://souldental.in/" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Review Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "SOUL Dental",
+    "image": "assets/images/clinic-exterior.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Apple Drop 205, Secretariat Hills, Bharat Nagar, Ibrahim Bagh, Neknampur",
+      "addressLocality": "Manikonda",
+      "addressRegion": "Telangana",
+      "postalCode": "500089",
+      "addressCountry": "IN"
+    },
+    "telephone": "+919030039393",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "61"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="SOUL Dental Home">
+        <div class="nav-logo-icon">�x��</div>
+        <div class="nav-logo-text">
+          <div class="brand-name">SOUL DENTAL</div>
+          <div class="brand-sub" data-i18n="nav-tagline">Smile · Care · Trust</div>
+        </div>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link active" data-i18n="nav-home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav-about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav-services">Services</a></li>
+        <li><a href="gallery.html" class="nav-link" data-i18n="nav-gallery">Gallery</a></li>
+        <li><a href="reviews.html" class="nav-link" data-i18n="nav-reviews">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+        <li class="nav-cta"><a href="appointment.html" class="btn btn-primary" data-i18n="nav-book">�x& Book Appointment</a></li>
+      </ul>
+      <button class="lang-toggle" id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"><span class="lang-inactive">త� </span> | <span class="lang-active">EN</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge fade-up">
+          <span class="badge" data-i18n="hero-badge">⭐ Rated 4.9 / 5 � Manikonda's Top Dental Clinic</span>
+        </div>
+        <h1 class="hero-title fade-up stagger-1">
+          <span data-i18n="hero-title-1">Your Smile,</span><br />
+          <span data-i18n="hero-title-2">Our</span> <span class="highlight" data-i18n="hero-title-highlight">Soulful</span> <span data-i18n="hero-title-3">Care</span>
+        </h1>
+        <p class="hero-subtitle fade-up stagger-2" data-i18n="hero-subtitle">
+          Experience world-class dental care at SOUL Dental � where every patient leaves with a brighter smile and a calmer heart. Trusted by 61+ happy patients across Hyderabad.
+        </p>
+        <div class="hero-cta fade-up stagger-3">
+          <a href="appointment.html" class="btn btn-primary btn-lg" data-i18n="hero-cta-book">�x& Book Appointment</a>
+          <a href="tel:+919030039393" class="btn btn-outline btn-lg" data-i18n="hero-cta-call">�x~ Call Now</a>
+        </div>
+        <div class="hero-stats fade-up stagger-4">
+          <div class="stat-item">
+            <span class="stat-number" data-count="4" data-suffix=".9⭐">0</span>
+            <span class="stat-label" data-i18n="hero-stat-rating-label">Google Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="61" data-suffix="+">0</span>
+            <span class="stat-label" data-i18n="hero-stat-patients-label">Happy Patients</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="6" data-suffix="">0</span>
+            <span class="stat-label" data-i18n="hero-stat-services-label">Services Offered</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap fade-in stagger-2">
+        <img src="assets/images/clinic-exterior.jpg" alt="SOUL Dental Clinic Exterior � Manikonda Hyderabad" class="hero-image-main" />
+        <div class="hero-float-card rating">
+          <div class="float-icon yellow">⭐</div>
+          <div class="float-text">
+            <div class="float-main" data-i18n="hero-float-rating-main">4.9 / 5 Rating</div>
+            <div class="float-sub" data-i18n="hero-float-rating-sub">61+ Google Reviews</div>
+          </div>
+        </div>
+        <div class="hero-float-card badge-card">
+          <div class="float-icon green">�x� </div>
+          <div class="float-text">
+            <div class="float-main" data-i18n="hero-float-top-main">Top Rated Clinic</div>
+            <div class="float-sub" data-i18n="hero-float-top-sub">Manikonda, Hyderabad</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stats-grid-item fade-up">
+          <div class="stats-number" data-count="4" data-suffix=".9⭐">4.9⭐</div>
+          <div class="stats-label" data-i18n="stats-label-1">Average Rating</div>
+        </div>
+        <div class="stats-grid-item fade-up stagger-1">
+          <div class="stats-number" data-count="61" data-suffix="+">61+</div>
+          <div class="stats-label" data-i18n="stats-label-2">Patient Reviews</div>
+        </div>
+        <div class="stats-grid-item fade-up stagger-2">
+          <div class="stats-number" data-count="6" data-suffix="">6</div>
+          <div class="stats-label" data-i18n="stats-label-3">Dental Services</div>
+        </div>
+        <div class="stats-grid-item fade-up stagger-3">
+          <div class="stats-number" data-count="100" data-suffix="%">100%</div>
+          <div class="stats-label" data-i18n="stats-label-4">Patient Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED SERVICES -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up" data-i18n="services-badge">�x�� What We Offer</span>
+        <h2 class="section-title fade-up stagger-1" data-i18n="services-title">Expert Dental Services</h2>
+        <p class="section-subtitle fade-up stagger-2" data-i18n="services-subtitle">From routine checkups to advanced procedures, we provide comprehensive dental care with a gentle touch.</p>
+        <div class="divider fade-up stagger-3"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-up stagger-1">
+          <div class="service-icon">�x��</div>
+          <h3 data-i18n="service1-title">Root Canal Treatment</h3>
+          <p data-i18n="service1-desc">Pain-free root canal procedures using the latest techniques to save your natural tooth and eliminate infection.</p>
+          <div class="service-meta">
+            <span data-i18n="service1-dur">⏱ 60�90 mins</span>
+            <span data-i18n="service1-attr">�S& Pain-free</span>
+          </div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" data-i18n="book-now">Book Now</a>
+        </div>
+        <div class="service-card fade-up stagger-2">
+          <div class="service-icon">�x�</div>
+          <h3 data-i18n="service2-title">Tooth Extraction</h3>
+          <p data-i18n="service2-desc">Safe and comfortable tooth removal with expert aftercare guidance to ensure quick and smooth recovery.</p>
+          <div class="service-meta">
+            <span data-i18n="service2-dur">⏱ 30�45 mins</span>
+            <span data-i18n="service2-attr">�S& Gentle</span>
+          </div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" data-i18n="book-now">Book Now</a>
+        </div>
+        <div class="service-card fade-up stagger-3">
+          <div class="service-icon">�S�</div>
+          <h3 data-i18n="service3-title">Cosmetic Dentistry</h3>
+          <p data-i18n="service3-desc">Smile makeovers including teeth whitening, veneers, and bonding to give you a confident, radiant smile.</p>
+          <div class="service-meta">
+            <span data-i18n="service3-dur">⏱ 45�120 mins</span>
+            <span data-i18n="service3-attr">�S& Stunning results</span>
+          </div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" data-i18n="book-now">Book Now</a>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px;">
+        <a href="services.html" class="btn btn-outline btn-lg" data-i18n="view-all-services">View All Services � </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="section-pad" style="background:var(--off-white)">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap fade-in">
+          <img src="assets/images/dr-sonika-office.jpg" alt="Dr. Sonika Reddy's Consultation Room" class="about-image-main" />
+          <div class="about-badge-float fade-up">
+            <div class="badge-num">⭐ 4.9</div>
+            <div class="badge-txt">Patient Rating</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="badge section-label fade-up" data-i18n="about-badge">�x�⬍�a"️ About SOUL Dental</span>
+          <h2 class="fade-up stagger-1" data-i18n="about-title">Where Every Smile Gets Personal Attention</h2>
+          <div class="divider" style="margin:20px 0;"></div>
+          <p class="fade-up stagger-2" data-i18n="about-desc">
+            Led by <strong>Dr. Sonika Reddy</strong>, SOUL Dental is built on the foundation of compassionate, transparent, and affordable dental care. We believe every patient deserves to feel safe, heard, and confident in their treatment plan.
+          </p>
+          <div class="about-features fade-up stagger-3">
+            <div class="about-feature-item">
+              <span class="feature-icon-small">�x�</span>
+              <div class="feature-text">
+                <h4 data-i18n="about-feat1-title">Clear Communication</h4>
+                <p data-i18n="about-feat1-desc">We explain every step before treatment</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <span class="feature-icon-small">�x�</span>
+              <div class="feature-text">
+                <h4 data-i18n="about-feat2-title">Affordable Pricing</h4>
+                <p data-i18n="about-feat2-desc">Best services at the lowest rates</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <span class="feature-icon-small">�x�`</span>
+              <div class="feature-text">
+                <h4 data-i18n="about-feat3-title">Patient Comfort</h4>
+                <p data-i18n="about-feat3-desc">Anxiety-free, gentle dental care</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <span class="feature-icon-small">�x�</span>
+              <div class="feature-text">
+                <h4 data-i18n="about-feat4-title">Modern Equipment</h4>
+                <p data-i18n="about-feat4-desc">State-of-the-art dental technology</p>
+              </div>
+            </div>
+          </div>
+          <div class="inclusivity-pills fade-up stagger-4">
+            <span class="pill pill-rainbow" data-i18n="pill-lgbtq">�x��️⬍�xR� LGBTQ+ Friendly</span>
+            <span class="pill pill-women" data-i18n="pill-women">�"� Women-Owned Business</span>
+          </div>
+          <div style="margin-top:32px;" class="fade-up stagger-5">
+            <a href="about.html" class="btn btn-primary" data-i18n="learn-more">Learn More About Us � </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS PREVIEW -->
+  <section class="section-pad reviews-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up" data-i18n="reviews-badge">�x� What Patients Say</span>
+        <h2 class="section-title fade-up stagger-1" data-i18n="reviews-title">Loved by Our Community</h2>
+        <div class="divider fade-up stagger-2"></div>
+      </div>
+      <div class="reviews-grid" style="margin-top:48px;">
+        <div class="review-card fade-up stagger-1">
+          <div class="review-quote">"</div>
+          <p class="review-text" data-i18n="review1-text">She explains procedures clearly and makes people feel comfortable and confident. Truly one of the best dental experiences I've had.</p>
+          <div class="review-stars">��&��&��&��&��&</div>
+          <div class="review-author">
+            <div class="author-avatar">PH</div>
+            <div class="author-info">
+              <div class="author-name">Prasam Halder</div>
+              <div class="author-tag" data-i18n="review-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-up stagger-2">
+          <div class="review-quote">"</div>
+          <p class="review-text" data-i18n="review2-text">Excellent experience with Dr. Sonika and her staff. The clinic is clean, modern, and the doctor is incredibly patient and professional.</p>
+          <div class="review-stars">��&��&��&��&��&</div>
+          <div class="review-author">
+            <div class="author-avatar">MO</div>
+            <div class="author-info">
+              <div class="author-name">Mounika</div>
+              <div class="author-tag" data-i18n="review-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-up stagger-3">
+          <div class="review-quote">"</div>
+          <p class="review-text" data-i18n="review3-text">Best services at the lowest rates! Dr. Sonika is very gentle and makes you feel at ease throughout the entire procedure. Highly recommended!</p>
+          <div class="review-stars">��&��&��&��&��&</div>
+          <div class="review-author">
+            <div class="author-avatar">SR</div>
+            <div class="author-info">
+              <div class="author-name">Sandeep Reddy</div>
+              <div class="author-tag" data-i18n="review-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px;">
+        <a href="reviews.html" class="btn btn-outline btn-lg" data-i18n="read-all-reviews">Read All Reviews � </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PREVIEW -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center">
+        <span class="badge section-label fade-up" data-i18n="map-badge">�x� Find Us</span>
+        <h2 class="section-title fade-up stagger-1" data-i18n="map-title">Visit Our Clinic</h2>
+        <p class="section-subtitle fade-up stagger-2" data-i18n="map-subtitle">Apple Drop 205, Secretariat Hills, Bharat Nagar, Manikonda, Hyderabad � 500089</p>
+        <div class="divider fade-up stagger-3"></div>
+      </div>
+      <div class="map-container fade-up stagger-2" style="margin-top:48px;">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.073!2d78.3817387!3d17.3905697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb97d5c0000001%3A0xsoul_dental!2sSOUL%20Dental!5e0!3m2!1sen!2sin!4v1711234567890!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="SOUL Dental Location on Google Maps"></iframe>
+      </div>
+      <div class="text-center" style="margin-top:32px;">
+        <a href="https://www.google.com/maps/place/SOUL+Dental/@17.3905697,78.3817387" target="_blank" class="btn btn-primary btn-lg" rel="noopener" data-i18n="get-directions">�x� Get Directions</a>
+        <a href="contact.html" class="btn btn-outline btn-lg" style="margin-left:16px;" data-i18n="view-contact">View Contact Info</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section style="background:linear-gradient(135deg,var(--primary),var(--navy));padding:80px 0;">
+    <div class="container text-center">
+      <h2 class="text-white fade-up" data-i18n="cta-title">Ready to Transform Your Smile?</h2>
+      <p style="color:rgba(255,255,255,0.8);margin:16px auto 36px;max-width:520px;font-size:1.1rem;" class="fade-up stagger-1" data-i18n="cta-subtitle">
+        Book your appointment today and experience the SOUL Dental difference � professional, caring, and affordable.
+      </p>
+      <div class="fade-up stagger-2" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="appointment.html" class="btn btn-white btn-lg" data-i18n="cta-book">�x& Book Appointment</a>
+        <a href="tel:+919030039393" class="btn btn-outline btn-lg text-white" style="border-color:rgba(255,255,255,0.5);color:white;" data-i18n="cta-call">�x~ 090300 39393</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:0;">
+            <div class="nav-logo-icon">�x��</div>
+            <div class="nav-logo-text">
+              <div class="brand-name" style="color:white;">SOUL DENTAL</div>
+              <div class="brand-sub">Smile · Care · Trust</div>
+            </div>
+          </div>
+          <p>Your trusted dental clinic in Manikonda, Hyderabad. We combine expertise with compassion for the best dental experience.</p>
+          <div class="inclusivity-pills" style="margin-top:16px;">
+            <span class="pill pill-rainbow" style="font-size:0.75rem;padding:6px 12px;">�x��️⬍�xR� LGBTQ+ Friendly</span>
+            <span class="pill pill-women" style="font-size:0.75rem;padding:6px 12px;">�"� Women-Owned</span>
+          </div>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Root Canal</a></li>
+            <li><a href="services.html">Tooth Extraction</a></li>
+            <li><a href="services.html">Wisdom Teeth</a></li>
+            <li><a href="services.html">General Care</a></li>
+            <li><a href="services.html">Preventive Care</a></li>
+            <li><a href="services.html">Cosmetic Dentistry</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact Us</div>
+          <div class="footer-contact-item">
+            <span>�x�</span>
+            <p>Apple Drop 205, Secretariat Hills, Manikonda, Hyderabad � 500089</p>
+          </div>
+          <div class="footer-contact-item">
+            <span>�x~</span>
+            <p><a href="tel:+919030039393" style="color:rgba(255,255,255,0.6);">090300 39393</a></p>
+          </div>
+          <div class="footer-contact-item">
+            <span>�x"�</span>
+            <p>Mon�Sat: 9:00 AM � 8:00 PM<br>Sunday: Closed</p>
+          </div>
+          <div style="margin-top:16px;">
+            <a href="https://wa.me/919030039393" target="_blank" class="btn btn-accent btn-sm" rel="noopener">�x� WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SOUL Dental. All rights reserved. | Apple Drop 205, Manikonda, Hyderabad</p>
+        <p>Made with ❤️ for beautiful smiles</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="floating-buttons">
+    <a href="https://wa.me/919030039393?text=Hello!%20I%20would%20like%20to%20book%20an%20appointment%20at%20SOUL%20Dental." target="_blank" class="fab fab-whatsapp" aria-label="Chat on WhatsApp" rel="noopener">
+      <span class="fab-label">WhatsApp Us</span>
+      �x�
+    </a>
+    <a href="tel:+919030039393" class="fab fab-call" aria-label="Call SOUL Dental">
+      <span class="fab-label">Call Now</span>
+      �x~
+    </a>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" aria-label="Back to top">� </button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
